@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Moto — Custom Helmet Studio",
+  "description": "Interactive 360-degree bespoke motorcycle helmet configurator with shell lacquer, surface material, visor tint, and emblem customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

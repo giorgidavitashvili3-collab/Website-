@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #010101;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1C1C1C;
+  --color-light-on-primary-container: #858484;
+  --color-light-secondary: #5F5E5E;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E5E2E1;
+  --color-light-on-secondary-container: #656464;
+  --color-light-tertiary: #010101;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #1D1C1B;
+  --color-light-on-tertiary-container: #878482;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FDF8F8;
+  --color-light-on-background: #1C1B1B;
+  --color-light-surface: #FDF8F8;
+  --color-light-surface-dim: #DDD9D8;
+  --color-light-surface-bright: #FDF8F8;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3F2;
+  --color-light-surface-container: #F1EDEC;
+  --color-light-surface-container-high: #EBE7E6;
+  --color-light-surface-container-highest: #E5E2E1;
+  --color-light-on-surface: #1C1B1B;
+  --color-light-surface-variant: #E0E3E3;
+  --color-light-on-surface-variant: #444748;
+  --color-light-outline: #747878;
+  --color-light-outline-variant: #C4C7C7;
+  --color-light-inverse-surface: #313030;
+  --color-light-inverse-on-surface: #F4F0EF;
+  --color-light-inverse-primary: #C8C6C5;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  --font-display: "Libre Baskerville", Georgia, serif;
+  --font-headline: "Libre Baskerville", Georgia, serif;
+  --font-title: "Proza Libre", sans-serif;
+  --font-body: "Proza Libre", sans-serif;
+  --font-label: "Proza Libre", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 32px;
+
+  --text-display-lg: 44px;
+  --text-display-lg--line-height: 52px;
+  --text-display-lg--letter-spacing: -0.5px;
+
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: 0px;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-md--letter-spacing: 0px;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.25px;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.4px;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 18px;
+  --text-mono-sm--letter-spacing: 0.2px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.helmet-interactive-zone {
+  cursor: pointer;
+  transition: opacity 120ms ease-out;
+}
+
+.helmet-interactive-zone:hover {
+  opacity: 0.94;
+}
+
+.helmet-3d-stage {
+  perspective: 1100px;
+}
+
+.helmet-3d-rig {
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+  will-change: transform;
+}
+
+.helmet-photo-mask {
+  mix-blend-mode: multiply;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000000 56%, transparent 74%);
+  mask-image: radial-gradient(circle at 50% 50%, #000000 56%, transparent 74%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .helmet-3d-rig {
+    transition: none;
+  }
+}
